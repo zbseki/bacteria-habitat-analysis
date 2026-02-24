@@ -1,0 +1,194 @@
+Name,Family,Where Found,Harmful to Humans
+Escherichia coli,Enterobacteriaceae,intestinal tract,Yes
+Staphylococcus aureus,Staphylococcaceae,"skin, nasal passages",Yes
+Lactobacillus acidophilus,Lactobacillaceae,human mouth & intestine,No
+Bacillus subtilis,Bacillaceae,soil,No
+Clostridium botulinum,Clostridiaceae,"soil, improperly canned foods",Yes
+Streptococcus pneumoniae,Streptococcaceae,"throat, nasal passages",Yes
+Pseudomonas aeruginosa,Pseudomonadaceae,"soil, water, skin flora",Yes
+Mycobacterium tuberculosis,Mycobacteriaceae,lungs,Yes
+Vibrio cholerae,Vibrionaceae,contaminated water,Yes
+Salmonella enterica,Enterobacteriaceae,intestinal tract,Yes
+Helicobacter pylori,Helicobacteraceae,stomach lining,Yes
+Neisseria gonorrhoeae,Neisseriaceae,genitourinary tract,Yes
+Lactococcus lactis,Streptococcaceae,"milk, plants",No
+Bacteroides fragilis,Bacteroidaceae,gastrointestinal tract,No
+Campylobacter jejuni,Campylobacteraceae,intestinal tract,Yes
+Listeria monocytogenes,Listeriaceae,"soil, water",Yes
+Acetobacter aceti,Acetobacteraceae,"fruits, vinegar",No
+Streptococcus mutans,Streptococcaceae,human mouth,Yes
+Propionibacterium acnes,Propionibacteriaceae,skin,No
+Bifidobacterium bifidum,Bifidobacteriaceae,intestinal tract,No
+Clostridium difficile,Clostridiaceae,intestinal tract,Yes
+Legionella pneumophila,Legionellaceae,water systems,Yes
+Borrelia burgdorferi,Spirochaetaceae,tick-infested areas,Yes
+Treponema pallidum,Spirochaetaceae,human body,Yes
+Chlamydia trachomatis,Chlamydiaceae,human genitourinary tract,Yes
+Mycoplasma pneumoniae,Mycoplasmataceae,respiratory tract,Yes
+Streptococcus pyogenes,Streptococcaceae,"throat, skin",Yes
+Haemophilus influenzae,Pasteurellaceae,respiratory tract,Yes
+Leptospira interrogans,Leptospiraceae,water contaminated by animal urine,Yes
+Streptococcus agalactiae,Streptococcaceae,intestinal and genitourinary tracts,Yes
+Shigella dysenteriae,Enterobacteriaceae,intestinal tract,Yes
+Enterococcus faecalis,Enterococcaceae,human gut,No
+Corynebacterium diphtheriae,Corynebacteriaceae,throat,Yes
+Klebsiella pneumoniae,Enterobacteriaceae,"mouth, skin, intestines",Yes
+Rickettsia rickettsii,Rickettsiaceae,tick-infested areas,Yes
+Serratia marcescens,Enterobacteriaceae,"soil, water, intestines",No
+Proteus mirabilis,Enterobacteriaceae,intestinal tract,No
+Gardnerella vaginalis,Bifidobacteriaceae,genitourinary tract,Yes
+Francisella tularensis,Francisellaceae,"infected animals, water",Yes
+Yersinia pestis,Enterobacteriaceae,infected fleas,Yes
+Clostridium perfringens,Clostridiaceae,"soil, intestines",Yes
+Staphylococcus epidermidis,Staphylococcaceae,skin,No
+Actinomyces israelii,Actinomycetaceae,"mouth, throat",No
+Fusobacterium nucleatum,Fusobacteriaceae,"mouth, throat",No
+Brucella abortus,Brucellaceae,infected animals,Yes
+Coxiella burnetii,Coxiellaceae,infected animals,Yes
+Streptococcus salivarius,Streptococcaceae,"human mouth, throat",No
+Streptomyces coelicolor,Streptomycetaceae,soil,No
+Rhodobacter sphaeroides,Rhodobacteraceae,"freshwater, marine environments",No
+Caulobacter crescentus,Caulobacteraceae,freshwater,No
+Anabaena sp.,Nostocaceae,freshwater environments,No
+Nitrosomonas europaea,Nitrosomonadaceae,"soil, water",No
+Rhizobium leguminosarum,Rhizobiaceae,root nodules of legumes,No
+Agrobacterium tumefaciens,Rhizobiaceae,plant tissues,Yes
+Bordetella pertussis,Alcaligenaceae,respiratory tract,Yes
+Dermatophilus congolensis,Dermatophilaceae,animal skin,Yes
+Ehrlichia chaffeensis,Anaplasmataceae,white-tailed deer,Yes
+Haemophilus ducreyi,Pasteurellaceae,human skin,Yes
+Ignatzschineria indica,Ignatzschineriaceae,infected wounds,Yes
+Janthinobacterium lividum,Oxalobacteraceae,"soil, water",No
+Klebsiella oxytoca,Enterobacteriaceae,intestinal tract,No
+Legionella longbeachae,Legionellaceae,soil,Yes
+Moraxella catarrhalis,Moraxellaceae,respiratory tract,Yes
+Neisseria meningitidis,Neisseriaceae,respiratory tract,Yes
+Ochrobactrum anthropi,Brucellaceae,"soil, water",No
+Pasteurella multocida,Pasteurellaceae,animal respiratory tracts,Yes
+Rickettsia prowazekii,Rickettsiaceae,body lice,Yes
+Serratia liquefaciens,Enterobacteriaceae,"soil, water",No
+Thermus aquaticus,Deinococcaceae,hot springs,No
+Ureaplasma urealyticum,Mycoplasmataceae,human urogenital tract,Yes
+Variovorax paradoxus,Comamonadaceae,soil,No
+Wolbachia sp.,Rickettsiaceae,arthropods,No
+Xanthomonas campestris,Xanthomonadaceae,plants,No
+Yersinia enterocolitica,Enterobacteriaceae,intestinal tract,Yes
+Zymomonas mobilis,Sphingomonadaceae,sugary environments,No
+Aeromonas hydrophila,Aeromonadaceae,freshwater,Yes
+Bifidobacterium longum,Bifidobacteriaceae,intestinal tract,No
+Citrobacter freundii,Enterobacteriaceae,intestinal tract,No
+Desulfovibrio vulgaris,Desulfovibrionaceae,"soil, water",No
+Enterobacter aerogenes,Enterobacteriaceae,intestinal tract,No
+Flavobacterium columnare,Flavobacteriaceae,freshwater,Yes
+Geobacter sulfurreducens,Geobacteraceae,soil,No
+Halomonas elongata,Halomonadaceae,salty environments,No
+Idiomarina loihiensis,Idiomarinaceae,deep-sea environments,No
+Jannaschia sp.,Rhodobacteraceae,marine environments,No
+Kocuria rhizophila,Micrococcaceae,soil,No
+Lysinibacillus sphaericus,Bacillaceae,soil,No
+Micrococcus luteus,Micrococcaceae,"skin, environment",No
+Nocardia asteroides,Nocardiaceae,soil,Yes
+Oceanospirillum linum,Oceanospirillaceae,marine environments,No
+Pantoea agglomerans,Enterobacteriaceae,"plants, soil",No
+Acidithiobacillus ferrooxidans,Acidithiobacillaceae,"acidic, sulfidic environments",No
+Alcaligenes faecalis,Alcaligenaceae,"soil, water, human feces",No
+Bdellovibrio bacteriovorus,Bdellovibrionaceae,predatory on other bacteria,No
+Burkholderia cepacia,Burkholderiaceae,"soil, water, rhizosphere",Yes
+Caldicellulosiruptor bescii,Clostridiaceae,hot springs,No
+Deinococcus radiodurans,Deinococcaceae,radioactive environments,No
+Enterococcus durans,Enterococcaceae,human and animal intestines,No
+Flavobacterium psychrophilum,Flavobacteriaceae,"freshwater, cold environments",Yes
+Gluconobacter oxydans,Acetobacteraceae,"fruits, flowers",No
+Halobacterium salinarum,Halobacteriaceae,salt lakes,No
+Isoptericola variabilis,Promicromonosporaceae,soil,No
+Janibacter hoylei,Intrasporangiaceae,high-altitude air,No
+Kytococcus sedentarius,Micrococcaceae,human skin,Yes
+Leuconostoc mesenteroides,Leuconostocaceae,"plants, fermented foods",No
+Methanobrevibacter smithii,Methanobacteriaceae,human and animal guts,No
+Nitrobacter winogradskyi,Nitrobacteraceae,"soil, water",No
+Oenococcus oeni,Leuconostocaceae,"wine, fermented beverages",No
+Prevotella intermedia,Prevotellaceae,human oral cavity,Yes
+Quinella ovalis,Lachnospiraceae,ruminant gut,No
+Rhodococcus fascians,Nocardiaceae,plants,Yes
+Sphingomonas wittichii,Sphingomonadaceae,"soil, water",No
+Thioalkalivibrio sulfidiphilus,Ectothiorhodospiraceae,"alkaline, sulfidic environments",No
+Ureibacillus thermosphaericus,Bacillaceae,hot compost,No
+Veillonella parvula,Veillonellaceae,human and animal mouths,No
+Xenorhabdus nematophila,Enterobacteriaceae,symbiotic with nematodes,Yes
+Yokenella regensburgei,Enterobacteriaceae,"environment, occasionally human samples",Yes
+Zooglea ramigera,Zoogloeaceae,wastewater treatment systems,No
+Aeromonas salmonicida,Aeromonadaceae,fish,Yes
+Brevundimonas diminuta,Caulobacteraceae,"water, environment",No
+Chryseobacterium indologenes,Flavobacteriaceae,"water, soil",Yes
+Dyadobacter fermentans,Cytophagaceae,"soil, plant roots",No
+Exiguobacterium sibiricum,Bacillaceae,cold environments,No
+Frankia alni,Frankiaceae,root nodules of alder trees,No
+Gordonia bronchialis,Tsukamurellaceae,"soil, human respiratory tract",Yes
+Hydrogenophaga pseudoflava,Comamonadaceae,"water, soil",No
+Inquilinus limosus,Burkholderiaceae,human respiratory tract,Yes
+Jonesia denitrificans,Actinomycetaceae,soil,No
+Klebsiella variicola,Enterobacteriaceae,"plant surfaces, human gut",No
+Lelliottia amnigena,Enterobacteriaceae,"water, soil, human gut",No
+Methylobacterium extorquens,Methylobacteriaceae,"soil, plants",No
+Nocardiopsis dassonvillei,Nocardiopsaceae,soil,Yes
+Opitutus terrae,Opitutaceae,soil,No
+Pseudonocardia dioxanivorans,Pseudonocardiaceae,soil,Yes
+Roseomonas gilardii,Rhodospirillaceae,"water, human clinical samples",Yes
+Stenotrophomonas maltophilia,Xanthomonadaceae,"soil, water, human clinical samples",Yes
+Tropheryma whipplei,Tropherymataceae,human intestine,Yes
+Achromobacter xylosoxidans,Alcaligenaceae,"water, soil",Yes
+Alloiococcus otitidis,Staphylococcaceae,human ear,No
+Azospirillum brasilense,Rhodospirillaceae,"soil, roots of plants",No
+Bartonella henselae,Bartonellaceae,"infected cats, cat fleas",Yes
+Bifidobacterium adolescentis,Bifidobacteriaceae,human intestine,No
+Campylobacter lari,Campylobacteraceae,"wild birds, domestic animals",Yes
+Capnocytophaga canimorsus,Flavobacteriaceae,dog and cat saliva,Yes
+Carnobacterium maltaromaticum,Carnobacteriaceae,food products,No
+Chromobacterium violaceum,Chromobacteriaceae,"soil, water",Yes
+Clavibacter michiganensis,Corynebacteriaceae,plants,Yes
+Corynebacterium striatum,Corynebacteriaceae,human skin,Yes
+Desulfitobacterium hafniense,Peptococcaceae,"soil, sediment",No
+Eikenella corrodens,Neisseriaceae,"human mouth, upper respiratory tract",Yes
+Facklamia hominis,Carnobacteriaceae,human urogenital and respiratory tracts,No
+Gallionella ferruginea,Gallionellaceae,"freshwater, iron-rich environments",No
+Hafnia alvei,Enterobacteriaceae,intestinal tracts of humans and animals,Yes
+Iodobacter fluviatile,Comamonadaceae,freshwater,No
+Kingella kingae,Neisseriaceae,human oropharynx,Yes
+Lachnoclostridium phytofermentans,Lachnospiraceae,soil,No
+Leclercia adecarboxylata,Enterobacteriaceae,"soil, water, human clinical samples",Yes
+Mannheimia haemolytica,Pasteurellaceae,respiratory tract of cattle,Yes
+Nocardia brasiliensis,Nocardiaceae,soil,Yes
+Oligella urethralis,Alcaligenaceae,human urogenital tract,Yes
+Paenibacillus polymyxa,Paenibacillaceae,"soil, root nodules",No
+Paracoccus denitrificans,Rhodobacteraceae,"soil, water",No
+Ralstonia solanacearum,Ralstoniaceae,"soil, plants",Yes
+Sanguibacter keddieii,Propionibacteriaceae,dairy products,No
+Tannerella forsythia,Bacteroidaceae,human oral cavity,Yes
+Unidentified Bacillus sp.,Bacillaceae,various environments,No
+Vagococcus fluvialis,Enterococcaceae,"water, fish",Yes
+Weissella confusa,Leuconostocaceae,"fermented foods, human clinical samples",Yes
+Xylella fastidiosa,Xanthomonadaceae,plants,Yes
+Yersinia ruckeri,Enterobacteriaceae,fish,Yes
+Zoogloea ramigera,Zoogloeaceae,wastewater treatment systems,No
+Acetobacter pasteurianus,Acetobacteraceae,fermented beverages,No
+Brevibacillus brevis,Bacillaceae,soil,No
+Curtobacterium flaccumfaciens,Corynebacteriaceae,plants,Yes
+Dysgonomonas gadei,Bacteroidaceae,human gut,No
+Empedobacter brevis,Flavobacteriaceae,"water, soil, human clinical samples",Yes
+Gemella haemolysans,Gemellaceae,human mucous membranes,No
+Helcococcus kunzii,Aerococcaceae,"human skin, wounds",Yes
+Ignavigranum ruoffiae,Planococcaceae,marine environments,No
+Jonesia quinghaiensis,Listeriaceae,"soil, water",No
+Kluyvera ascorbata,Enterobacteriaceae,"environment, human gut",No
+Lysobacter enzymogenes,Xanthomonadaceae,soil,No
+Megasphaera elsdenii,Veillonellaceae,animal intestines,No
+Neorickettsia sennetsu,Anaplasmataceae,infected fish,Yes
+Novosphingobium aromaticivorans,Sphingomonadaceae,"soil, water",No
+Ornithinibacillus scapharcae,Bacillaceae,marine environments,No
+Pirellula staleyi,Planctomycetaceae,freshwater environments,No
+Quatrococcus ludwigii,Micrococcaceae,human skin,No
+Rathayibacter toxicus,Microbacteriaceae,infected grasses,Yes
+Simonsiella muelleri,Simonsiellaceae,animal mucous membranes,No
+Tepidimonas arfidensis,Comamonadaceae,thermal springs,No
+Ulvibacter litoralis,Flavobacteriaceae,marine environments,No
+Vibrio vulnificus,Vibrionaceae,marine environments,Yes
