@@ -1,3 +1,4 @@
+
 # Bacteria Habitat Analysis
 
 This project explores where bacteria are commonly found and which environments contain the highest proportion of bacteria that are harmful to humans.
@@ -122,3 +123,7 @@ bacteria-analysis
 │
 ├── requirements.txt
 └── README.md
+=======
+# bacteria-habitat-analysis
+Exploring which environments contain more harmful bacteria.
+
